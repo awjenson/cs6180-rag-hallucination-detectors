@@ -1,0 +1,37 @@
+detector,group,domain,accuracy,precision,recall,f1,auroc
+Qwen 7B zero-shot,Controlled,general,0.63,0.71,0.44,0.54,
+Qwen 7B few-shot,Controlled,general,0.67,0.74,0.52,0.61,
+RAGAS + Qwen 7B,Controlled,general,0.63,0.62,0.68,0.65,0.65
+Llama 3 8B zero-shot,Controlled,general,0.52,0.56,0.18,0.27,
+Lynx 8B,Controlled,general,0.54,0.6,0.24,0.34,
+HHEM,Reference,general,0.48,0.38,0.06,0.1,0.58
+LettuceDetect,Reference,general,0.55,0.86,0.12,0.21,0.55
+MiniCheck,Reference,general,0.68,0.69,0.66,0.67,0.72
+Always hallucination (reference),Reference,general,0.5,0.5,1.0,0.67,
+Qwen 7B zero-shot,Controlled,medical,0.66,0.7,0.56,0.62,
+Qwen 7B few-shot,Controlled,medical,0.63,0.61,0.7,0.65,
+RAGAS + Qwen 7B,Controlled,medical,0.56,0.57,0.48,0.52,0.56
+Llama 3 8B zero-shot,Controlled,medical,0.54,0.7,0.14,0.23,
+Lynx 8B,Controlled,medical,0.57,0.63,0.34,0.44,
+HHEM,Reference,medical,0.49,0.47,0.16,0.24,0.51
+LettuceDetect,Reference,medical,0.53,1.0,0.06,0.11,0.53
+MiniCheck,Reference,medical,0.57,0.59,0.44,0.51,0.59
+Always hallucination (reference),Reference,medical,0.5,0.5,1.0,0.67,
+Qwen 7B zero-shot,Controlled,finance,0.72,0.74,0.68,0.71,
+Qwen 7B few-shot,Controlled,finance,0.61,0.6,0.66,0.63,
+RAGAS + Qwen 7B,Controlled,finance,0.74,0.72,0.78,0.75,0.81
+Llama 3 8B zero-shot,Controlled,finance,0.64,0.79,0.38,0.51,
+Lynx 8B,Controlled,finance,0.73,0.73,0.74,0.73,
+HHEM,Reference,finance,0.49,0.49,0.8,0.61,0.49
+LettuceDetect,Reference,finance,0.46,0.48,0.78,0.59,0.45
+MiniCheck,Reference,finance,0.47,0.48,0.9,0.63,0.47
+Always hallucination (reference),Reference,finance,0.5,0.5,1.0,0.67,
+Qwen 7B zero-shot,Controlled,all,0.67,0.72,0.56,0.63,
+Qwen 7B few-shot,Controlled,all,0.64,0.64,0.63,0.63,
+RAGAS + Qwen 7B,Controlled,all,0.64,0.64,0.65,0.64,0.68
+Llama 3 8B zero-shot,Controlled,all,0.57,0.7,0.23,0.35,
+Lynx 8B,Controlled,all,0.61,0.67,0.44,0.53,
+HHEM,Reference,all,0.49,0.48,0.34,0.4,0.52
+LettuceDetect,Reference,all,0.51,0.52,0.32,0.4,0.51
+MiniCheck,Reference,all,0.57,0.56,0.67,0.61,0.58
+Always hallucination (reference),Reference,all,0.5,0.5,1.0,0.67,

@@ -1,0 +1,4 @@
+domain,Average: LLM judges vs. small classifiers,Change [95% CI]
+general,0.60 vs. 0.57,+0.028 [-0.038 to +0.085] (not clear)
+medical,0.59 vs. 0.53,+0.062 [-0.001 to +0.127] (not clear)
+finance,0.69 vs. 0.47,+0.215 [+0.109 to +0.315] (clear)

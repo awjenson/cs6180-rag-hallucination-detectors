@@ -1,0 +1,5 @@
+hypothesis,verdict,evidence
+H1: Domain drop,largely not supported,1 of 4 detectors above chance on general text dropped clearly (MiniCheck); improved: Lynx 8B
+H2: Hardest error types,partly supported,"hardest: wrong_context, synthesis; easiest: wrong_number; not testable: negation"
+H3: Model trade-off,partly supported,LLM judges minus small classifiers [95% CI]: medical +0.062 [-0.001 to +0.127] (not clear); finance +0.215 [+0.109 to +0.315] (clear)
+H3b: Method at equal size,not supported,clear changes: none of 4 comparisons

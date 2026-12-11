@@ -1,0 +1,4 @@
+domain,Passage length (median tokens),Answer length (median words),Word-overlap gap (faithful − hallucinated),Faithful answers with a calculated number (%),Hallucinations fully unsupported (%)
+general,881,44.5,0.09,4,32
+medical,427,80.5,0.01,0,8
+finance,1005,59.0,0.0,86,44

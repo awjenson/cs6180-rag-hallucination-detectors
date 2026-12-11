@@ -1,0 +1,5 @@
+Question,label,Accuracy,Change [95% CI]
+Does adding 4 examples help Qwen?,Examples,Qwen 7B zero-shot 0.67 → Qwen 7B few-shot 0.64,-0.03 [-0.09 to +0.03] (not clear)
+Does checking claims one by one help Qwen?,Claim-by-claim checking,Qwen 7B few-shot 0.64 → RAGAS + Qwen 7B 0.64,+0.01 [-0.07 to +0.08] (not clear)
+Does training for detection help Llama? (Lynx = trained Llama),Detection training,Llama 3 8B zero-shot 0.57 → Lynx 8B 0.61,+0.05 [-0.02 to +0.11] (not clear)
+"Does training beat prompting? (Lynx vs. few-shot Qwen, different base models)",Training vs. prompting,Qwen 7B few-shot 0.64 → Lynx 8B 0.61,-0.02 [-0.10 to +0.05] (not clear)

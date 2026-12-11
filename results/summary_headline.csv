@@ -1,0 +1,4 @@
+domain,detectors clearly above chance,most accurate
+general,4 of 8,MiniCheck (0.68)
+medical,2 of 8,Qwen 7B zero-shot (0.66)
+finance,5 of 8,RAGAS + Qwen 7B (0.74)

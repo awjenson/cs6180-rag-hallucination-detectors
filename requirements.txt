@@ -1,0 +1,38 @@
+# CS6180 Final Project (Team 4, Andrew Jenson)
+# Do RAG hallucination detectors work outside the setting they were built for?
+#
+# Environment: Google Colab, Python 3, NVIDIA L4 GPU (24 GB) for the detector runs.
+# Versions below are the ones printed by the notebook's "Import libraries" cell.
+# Note: torch printed as 2.14.1+cpu because the final pass reran the analysis on a CPU runtime;
+# the detectors were run with the CUDA build of the same version on the L4 GPU.
+
+# --- Core (preinstalled in Colab; pinned to the versions used) ---
+torch==2.14.1
+transformers==5.24.1
+datasets==5.0.1
+numpy==2.4.6
+pandas==2.2.3
+scikit-learn==1.6.1
+
+# --- Installed by the notebook ("Install libraries" cell) ---
+ragas==0.4.4
+openai==2.54.0
+lettucedetect==0.2.3
+python-dotenv>=1.2.2        # reinstalled after LettuceDetect, which downgrades it
+
+# --- Preinstalled in Colab, used directly (versions not printed by the notebook) ---
+matplotlib                  # charts in figures/
+nltk                        # MiniCheck splits long documents (downloads punkt_tab)
+accelerate                  # needed by transformers for device_map="auto" (LLM judges)
+requests                    # health check for the local vLLM server (RAGAS)
+
+# --- Installed separately (not installable with a plain `pip install -r`) ---
+# MiniCheck: install WITHOUT dependencies so it cannot replace the PyTorch version above:
+#   pip install --no-deps "minicheck @ git+https://github.com/Liyan06/MiniCheck.git@main"
+#
+# vLLM: serves Qwen 2.5 7B as a local OpenAI-compatible server for RAGAS. The notebook installs
+# it automatically into its own virtual environment (/content/vllm_env) so it cannot change the
+# packages above:
+#   pip install uv && uv venv /content/vllm_env && uv pip install --python /content/vllm_env/bin/python vllm
+#
+# Colab-only: google-colab (Drive mounting and Secrets) is built into Colab and is not on PyPI.

@@ -1,0 +1,151 @@
+id,error_type,reason,model
+finqa_6683,unsupported_addition,The calculation of percentage change in capital expenditures using capitalized interest is not supported by the documents.,gpt-4o-2024-08-06
+finqa_7318,wrong_number,The calculation of the proportion is incorrect.,gpt-4o-2024-08-06
+finqa_6855,wrong_number,The total value of shares purchased during October 2018 is not $239.1 million.,gpt-4o-2024-08-06
+finqa_6698,wrong_number,"The $711 million refers to development costs incurred, not a decrease.",gpt-4o-2024-08-06
+finqa_7236,wrong_number,"The percentage calculation is incorrect; it should be approximately 17.75%, not 28%.",gpt-4o-2024-08-06
+finqa_6317,wrong_number,The percentage calculation of intangible assets related to the license is incorrect.,gpt-4o-2024-08-06
+finqa_6568,wrong_number,The ratio calculation is incorrect.,gpt-4o-2024-08-06
+finqa_6987,wrong_number,The documents state Mr. Oppenheimer has 149768 shares excluding 450000 unvested RSUs.,gpt-4o-2024-08-06
+finqa_7201,wrong_number,The calculated percentage increase is incorrect.,gpt-4o-2024-08-06
+finqa_7018,contradiction,"The documents state a 5% increase, not a decrease, in revenue-ton-miles.",gpt-4o-2024-08-06
+finqa_6310,synthesis,The calculation incorrectly combines shares from different plans.,gpt-4o-2024-08-06
+finqa_6830,wrong_context,"The 17% tax rate is the overall effective income tax rate, not specific to the gain on the sale of Enlink interests.",gpt-4o-2024-08-06
+finqa_6680,wrong_number,The calculation of percent decrease is incorrect.,gpt-4o-2024-08-06
+finqa_6514,unsupported_addition,The $21.6 million addition is not mentioned in the documents.,gpt-4o-2024-08-06
+finqa_6911,wrong_number,"The $760,000 refers to the principal amount, not interest.",gpt-4o-2024-08-06
+finqa_6723,wrong_number,The calculation of 74.7% is incorrect based on the given data.,gpt-4o-2024-08-06
+finqa_7314,wrong_number,The total future commitments amount is incorrect.,gpt-4o-2024-08-06
+finqa_7048,wrong_number,The value $108.51 is not in millions; it is the weighted-average grant-date fair value per share.,gpt-4o-2024-08-06
+finqa_6762,contradiction,Abiomed outperformed the Nasdaq Composite Index over the full period.,gpt-4o-2024-08-06
+finqa_6501,wrong_number,The calculation of $6.25 million is incorrect based on the given data.,gpt-4o-2024-08-06
+finqa_6887,wrong_number,The ratio calculation uses incorrect denominators.,gpt-4o-2024-08-06
+finqa_6315,wrong_number,"The nuclear realized price changes were $194 million, not 9% of the decrease.",gpt-4o-2024-08-06
+finqa_6644,wrong_number,"The total value excluding the euro should be 372, not 305.",gpt-4o-2024-08-06
+finqa_6639,wrong_number,"The number $24,664,000 does not match any calculation or data in the documents.",gpt-4o-2024-08-06
+finqa_6298,wrong_number,The calculation uses incorrect numbers for cash flows.,gpt-4o-2024-08-06
+finqa_6601,wrong_number,"The fair value is calculated using the number of shares and the weighted average grant-date fair value, not directly given as $42 million.",gpt-4o-2024-08-06
+finqa_7221,wrong_number,The percentage increase was incorrectly calculated as 2.14% instead of 3.09%.,gpt-4o-2024-08-06
+finqa_7178,wrong_number,"The number $59,808,536.48 million does not match any figures in the documents.",gpt-4o-2024-08-06
+finqa_6257,wrong_number,The numbers for 2012 and 2013 do not match the documents.,gpt-4o-2024-08-06
+finqa_6455,wrong_number,The calculation of 11.1% does not match the documents.,gpt-4o-2024-08-06
+finqa_6481,wrong_number,The operating lease payment for 2019 is incorrectly stated as $378 million instead of $419 million.,gpt-4o-2024-08-06
+finqa_6615,wrong_number,The calculation of total retiree medical and other service costs is incorrect.,gpt-4o-2024-08-06
+finqa_7390,wrong_number,"448.6 million is the shipment volume, not the portion of total shipments.",gpt-4o-2024-08-06
+finqa_6896,wrong_number,The calculation of international sales is incorrect.,gpt-4o-2024-08-06
+finqa_6587,wrong_number,"The correct five year total return is $248.36, not $148.36.",gpt-4o-2024-08-06
+finqa_6652,wrong_context,Total accrued liabilities were incorrectly used as accrued income taxes.,gpt-4o-2024-08-06
+finqa_6424,wrong_context,The calculation is applied to cash flow instead of the money pool balance.,gpt-4o-2024-08-06
+finqa_7392,unsupported_addition,The documents do not provide free cash flow data for 2001.,gpt-4o-2024-08-06
+finqa_7139,contradiction,The documents show series A had a higher total return than series B.,gpt-4o-2024-08-06
+finqa_6815,wrong_number,"Cash from operating activities in 2017 is -$799 million, not $799 million.",gpt-4o-2024-08-06
+finqa_6580,wrong_number,"The document states $6.2 billion remained, not 62%.",gpt-4o-2024-08-06
+finqa_6609,wrong_number,The documents do not provide 2009 figures for Bermuda subsidiaries.,gpt-4o-2024-08-06
+finqa_6957,wrong_number,"The documents show a reduction of 37 million shares, not 27 million.",gpt-4o-2024-08-06
+finqa_7167,wrong_number,The calculation uses the wrong total number of shares.,gpt-4o-2024-08-06
+finqa_6320,wrong_number,The percentage calculation uses the wrong total for loans held for sale.,gpt-4o-2024-08-06
+finqa_6833,wrong_number,"The total expected cash outflow is $23,556 million, not $35,515 million.",gpt-4o-2024-08-06
+finqa_6992,wrong_number,The main line and branch line miles do not match the document data.,gpt-4o-2024-08-06
+finqa_7199,unsupported_addition,The documents do not mention payments for revenue from clients or actual revenue recorded.,gpt-4o-2024-08-06
+finqa_6279,wrong_number,"The documents show impairment costs of $1.6 million from 2003 to 2005, not $6.1 million.",gpt-4o-2024-08-06
+finqa_6722,wrong_number,"The document states higher pricing accounted for $765 million of the $824 million increase, not 92.8%.",gpt-4o-2024-08-06
+1322,wrong_context,The documents do not mention hyaline cartilage in the ears.,gpt-4o-2024-08-06
+4135,contradiction,The customer care number is explicitly provided as +91-22-40770600 in the documents.,gpt-4o-2024-08-06
+8159,synthesis,Combines information about prevalence and association with inflammation incorrectly.,gpt-4o-2024-08-06
+1179,unsupported_addition,The documents do not mention how to respond based on the closeness of the relationship.,gpt-4o-2024-08-06
+1691,wrong_context,"The cognitive processing of decision-making is related to the orbitofrontal cortex, not the orbital area.",gpt-4o-2024-08-06
+2689,wrong_number,"The median mid-career salary for Harvey Mudd alumni is $133,000, not $134,000.",gpt-4o-2024-08-06
+3870,contradiction,"The documents distinguish misdemeanors from infractions, not equate them.",gpt-4o-2024-08-06
+7267,unsupported_addition,The documents do not mention assistive bioengineering specifically aiding cognitive and physical processes.,gpt-4o-2024-08-06
+5493,wrong_context,"The hours provided are for the Adoption Centre, not Pet Barn.",gpt-4o-2024-08-06
+2385,unsupported_addition,The documents do not state that a Power System Operator likely requires NERC certification.,gpt-4o-2024-08-06
+6874,outside_knowledge,The documents do not mention the tax deductibility of AP or CPA exam fees.,gpt-4o-2024-08-06
+6560,wrong_context,The ranges 90-109 and 110-119 are not specified for different age groups in the documents.,gpt-4o-2024-08-06
+7974,wrong_context,"Catechol oxidase is found in the cell cytoplasm, not in vacuoles.",gpt-4o-2024-08-06
+7918,synthesis,The unsupported sentences combine multiple functions and associations of dopamine from different parts of the documents.,gpt-4o-2024-08-06
+4058,synthesis,Combines different estimates of the contagious period into one statement.,gpt-4o-2024-08-06
+3065,wrong_number,"Steel gutters cost $8-$10 per linear foot, not $16-$25.",gpt-4o-2024-08-06
+6522,wrong_context,"Form 9465 is for setting up payments, not finding out how much is owed.",gpt-4o-2024-08-06
+9143,unsupported_addition,The documents do not mention 'crown of laurels' as a meaning of Kaylee.,gpt-4o-2024-08-06
+5975,unsupported_addition,The documents do not mention police contacting citizens after driving complaints.,gpt-4o-2024-08-06
+7791,wrong_context,The suggestion to keep records from one year to permanently is not specific to New Zealand.,gpt-4o-2024-08-06
+1072,wrong_number,"The American Heart Association recommends less than 2,000 mg, not the average intake.",gpt-4o-2024-08-06
+7551,unsupported_addition,"The documents do not mention agility, grace, beauty, honesty, or freedom as symbols of a zebra.",gpt-4o-2024-08-06
+1792,synthesis,Combines multiple figures from different contexts incorrectly.,gpt-4o-2024-08-06
+3071,synthesis,Combines price ranges from different contexts incorrectly.,gpt-4o-2024-08-06
+7857,wrong_context,"The $4,000 to $10,000 range includes materials, not excludes them.",gpt-4o-2024-08-06
+3170,wrong_number,The documents do not provide a salary of $60 million for Ellen DeGeneres or Wendy Williams.,gpt-4o-2024-08-06
+963,synthesis,Combines elements from different contexts not collectively supported by the documents.,gpt-4o-2024-08-06
+3352,contradiction,"The documents state John Brennan was born in Philadelphia, not Perth, Western Australia.",gpt-4o-2024-08-06
+9185,wrong_context,The sentences mix characteristics of temperate deciduous forests with those of temperate rainforests.,gpt-4o-2024-08-06
+5360,unsupported_addition,"The documents do not mention strength, courage, challenges, endurance, or longing for rescue or return to home as symbols of mountains.",gpt-4o-2024-08-06
+3633,unsupported_addition,The documents do not mention Abbott Laboratories owning Thoratec.,gpt-4o-2024-08-06
+7879,unsupported_addition,"The documents do not mention lovebirds, scepter, or mirror as Aphrodite's symbols.",gpt-4o-2024-08-06
+3619,unsupported_addition,The documents do not mention geothermal soil compaction tests specifically.,gpt-4o-2024-08-06
+1194,wrong_context,"Magic logs are mentioned for profit, but not crafting; normal logs are for experience, not money; Choking Ivy is for experience, not money.",gpt-4o-2024-08-06
+7209,wrong_context,"The median and average salaries mentioned are for Vice-Presidents in general, not specifically for the Vice President of the United States.",gpt-4o-2024-08-06
+8412,wrong_number,"Only four other states seceded later, not six.",gpt-4o-2024-08-06
+3550,unsupported_addition,The documents do not mention that marketing orientation involves communicating value for promotion or selling.,gpt-4o-2024-08-06
+6144,unsupported_addition,The documents do not mention Adam Smith as the designer of capitalism.,gpt-4o-2024-08-06
+6019,unsupported_addition,The documents do not mention the significant role of Native American culture in the American cultural landscape or their ongoing contributions to the country.,gpt-4o-2024-08-06
+1163,wrong_context,"Allen Mandelbaum used iambic pentameter for translation, not Homer's original work.",gpt-4o-2024-08-06
+846,unsupported_addition,Herpes simplex is not mentioned as a cause of respiratory tract infections in the documents.,gpt-4o-2024-08-06
+1571,wrong_number,"The documents suggest 50-80 grams as the initiation point of ketosis, not to stop it.",gpt-4o-2024-08-06
+4772,unsupported_addition,The expression number 6 and related traits are not mentioned in the documents.,gpt-4o-2024-08-06
+5811,wrong_context,"Sarnath is located in Uttar Pradesh, not Punjab.",gpt-4o-2024-08-06
+5016,wrong_context,"Itching, swelling, and skin reactions are symptoms of a yogurt allergy, not from expired yogurt.",gpt-4o-2024-08-06
+7146,unsupported_addition,The documents do not mention that a pension can be received indefinitely.,gpt-4o-2024-08-06
+4271,unsupported_addition,The documents do not mention memory and imagination as functions of the cerebrum.,gpt-4o-2024-08-06
+6828,wrong_context,True labor contractions occur before full dilation and the pushing stage.,gpt-4o-2024-08-06
+1037,wrong_context,"The name Bastian is derived from Sebastia, but 'Venerable' is the meaning of the Latin name Bastian, not Sebastia.",gpt-4o-2024-08-06
+1323,wrong_number,"The average cost per person in residential facilities was incorrectly stated as $191,560 per month.",gpt-4o-2024-08-06
+pubmedqa_53242,wrong_context,The statement about configural processing and motor coordination is applied to tasks not related to the FBT.,gpt-4o-2024-08-06
+pubmedqa_49109,contradiction,"The documents state there was no significant difference in acute effects on motor scores, but the unsupported sentence claims there was no significant difference in acute effects.",gpt-4o-2024-08-06
+pubmedqa_7800,unsupported_addition,The documents do not explicitly state that grade is a better prognostic factor than stage.,gpt-4o-2024-08-06
+pubmedqa_38613,wrong_context,The study did not examine access to care for patients with chronic hepatitis C.,gpt-4o-2024-08-06
+pubmedqa_33271,contradiction,The documents state plan specificity was unrelated to weight loss overall.,gpt-4o-2024-08-06
+pubmedqa_32716,contradiction,The documents explicitly state that the study was designed to evaluate the diagnostic accuracy of serum procalcitonin for the diagnosis of severity in acute pancreatitis.,gpt-4o-2024-08-06
+pubmedqa_29845,wrong_context,The study on Doppler parameters does not relate to maternal blood cortisol.,gpt-4o-2024-08-06
+pubmedqa_24022,unsupported_addition,The documents do not suggest different management strategies for tSAH and concussion.,gpt-4o-2024-08-06
+pubmedqa_43904,unsupported_addition,"The documents do not mention user engagement, traffic patterns, or credibility indicators.",gpt-4o-2024-08-06
+pubmedqa_34471,unsupported_addition,The documents do not mention early surgery changing prognosis for entero-urinary fistulas.,gpt-4o-2024-08-06
+pubmedqa_32950,unsupported_addition,The documents do not mention a correlation between urethral pressure profilometry and symptoms assessment.,gpt-4o-2024-08-06
+pubmedqa_34515,contradiction,The documents state the risk is unclear in the absence of hazardous circumstances.,gpt-4o-2024-08-06
+pubmedqa_48930,unsupported_addition,The documents do not state that CPP monitoring ensures optimal cerebral perfusion and oxygenation.,gpt-4o-2024-08-06
+pubmedqa_41567,unsupported_addition,The documents do not mention a gender gap in the HIV response.,gpt-4o-2024-08-06
+pubmedqa_884,unsupported_addition,The documents do not mention oral cytology as a diagnostic tool for HIV.,gpt-4o-2024-08-06
+pubmedqa_37691,unsupported_addition,The documents do not mention outcomes related to nerve preservation or factors for determining necessity.,gpt-4o-2024-08-06
+pubmedqa_8993,synthesis,"The documents mention parental factors affecting IQ variance, not coping in school.",gpt-4o-2024-08-06
+pubmedqa_2880,unsupported_addition,The documents do not mention the need for further research and data.,gpt-4o-2024-08-06
+pubmedqa_41683,wrong_context,The prenatal diagnosis study is unrelated to the 'in-house' neutralization assay.,gpt-4o-2024-08-06
+pubmedqa_30468,unsupported_addition,The documents do not mention multiple studies showing perfusion CTA's effectiveness.,gpt-4o-2024-08-06
+pubmedqa_2436,wrong_context,"The study among older Europeans examined socio-economic factors, not physical exposures at work.",gpt-4o-2024-08-06
+pubmedqa_57895,wrong_context,"The COCH gene mutation is linked to otovestibular deterioration, not specifically to LVAS.",gpt-4o-2024-08-06
+pubmedqa_13596,wrong_context,The difference in acceptance of diagnosis based on symptom scores is not directly related to agreement on symptoms.,gpt-4o-2024-08-06
+pubmedqa_18077,unsupported_addition,"The documents do not mention verifying FDG-PET/CT results by histology, ultrasound, or clinical follow-up.",gpt-4o-2024-08-06
+pubmedqa_58539,unsupported_addition,The documents do not mention if the dwarf male system facilitates gene flow.,gpt-4o-2024-08-06
+pubmedqa_6929,unsupported_addition,The documents do not mention the impact on predicting preterm delivery or other pregnancy outcomes.,gpt-4o-2024-08-06
+pubmedqa_8706,wrong_context,"The study's findings on motion parameters relate to adult patients, not pediatric spondylolisthesis.",gpt-4o-2024-08-06
+pubmedqa_1678,wrong_context,The document mentions DWI for these lesions but not in the context of brain lesions.,gpt-4o-2024-08-06
+pubmedqa_11245,unsupported_addition,The documents do not mention the viability of the approach for cases where other methods have not been successful.,gpt-4o-2024-08-06
+pubmedqa_22165,unsupported_addition,The documents do not mention geographical heterogeneity in the analysis.,gpt-4o-2024-08-06
+pubmedqa_32258,unsupported_addition,The documents do not mention evaluating the effectiveness of health insurance schemes as a key focus.,gpt-4o-2024-08-06
+pubmedqa_52183,unsupported_addition,The documents do not mention studies comparing attentional focus with other interventions.,gpt-4o-2024-08-06
+pubmedqa_43157,synthesis,The errors arise from combining information across different parts of the documents.,gpt-4o-2024-08-06
+pubmedqa_43880,unsupported_addition,The documents do not provide specific results about reduced hospital stay.,gpt-4o-2024-08-06
+pubmedqa_16851,unsupported_addition,The documents do not state that the channels are not considered ancient meridians.,gpt-4o-2024-08-06
+pubmedqa_43252,wrong_context,"The Z0011 trial results apply to lumpectomy, not mastectomy.",gpt-4o-2024-08-06
+pubmedqa_4019,unsupported_addition,The documents do not state that greater acculturation was associated with measuring cardiovascular risk factors.,gpt-4o-2024-08-06
+pubmedqa_35273,unsupported_addition,The documents do not mention that breast cancer biopsy can influence SLN status.,gpt-4o-2024-08-06
+pubmedqa_1605,synthesis,The answer combines information from different contexts and documents to suggest a conclusion not directly supported.,gpt-4o-2024-08-06
+pubmedqa_14641,unsupported_addition,The documents do not mention normotensive patients specifically.,gpt-4o-2024-08-06
+pubmedqa_13407,unsupported_addition,"The documents do not mention the impact of first-generation, highly crosslinked UHMWPE on microbial adhesion.",gpt-4o-2024-08-06
+pubmedqa_25027,unsupported_addition,The documents do not mention problematic severe asthma (PSA) or its comparison to OB.,gpt-4o-2024-08-06
+pubmedqa_22625,unsupported_addition,The documents do not mention the reliability of the new staging system for T1 and T2 disease.,gpt-4o-2024-08-06
+pubmedqa_47534,wrong_context,"The statistical insignificance of factors like age, gender, education, and religion was related to advance directive engagement, not hospitalization costs.",gpt-4o-2024-08-06
+pubmedqa_45589,wrong_context,"The statement about suitability and appropriateness applies to orthopaedic and traumatological articles, not gastroenterology and hepatology.",gpt-4o-2024-08-06
+pubmedqa_24140,contradiction,The documents do not state that toe patterns provide more information than finger patterns.,gpt-4o-2024-08-06
+pubmedqa_38346,synthesis,The unsupported sentences combine information from different studies not directly linked in the documents.,gpt-4o-2024-08-06
+pubmedqa_51853,wrong_context,"Pharmacodynamic analyses were conducted in the UK, not Europe as a whole.",gpt-4o-2024-08-06
+pubmedqa_55933,wrong_context,"The positive influence towards rural practice was reported by Dunedin graduates, not Pukawakawa participants.",gpt-4o-2024-08-06
+pubmedqa_15430,wrong_context,The study's aims are misattributed to the wrong context or document.,gpt-4o-2024-08-06

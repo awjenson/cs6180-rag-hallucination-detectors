@@ -1,0 +1,25 @@
+detector,domain,type,caught,false_alarms
+Qwen 7B zero-shot,general,LLM judge,0.44,0.18
+Qwen 7B zero-shot,medical,LLM judge,0.56,0.24
+Qwen 7B zero-shot,finance,LLM judge,0.68,0.24
+Qwen 7B few-shot,general,LLM judge,0.52,0.18
+Qwen 7B few-shot,medical,LLM judge,0.7,0.44
+Qwen 7B few-shot,finance,LLM judge,0.66,0.44
+RAGAS + Qwen 7B,general,LLM judge,0.68,0.42
+RAGAS + Qwen 7B,medical,LLM judge,0.48,0.36
+RAGAS + Qwen 7B,finance,LLM judge,0.78,0.3
+Llama 3 8B zero-shot,general,LLM judge,0.18,0.14
+Llama 3 8B zero-shot,medical,LLM judge,0.14,0.06
+Llama 3 8B zero-shot,finance,LLM judge,0.38,0.1
+Lynx 8B,general,LLM judge,0.24,0.16
+Lynx 8B,medical,LLM judge,0.34,0.2
+Lynx 8B,finance,LLM judge,0.74,0.28
+HHEM,general,Small classifier,0.06,0.1
+HHEM,medical,Small classifier,0.16,0.18
+HHEM,finance,Small classifier,0.8,0.82
+LettuceDetect,general,Small classifier,0.12,0.02
+LettuceDetect,medical,Small classifier,0.06,0.0
+LettuceDetect,finance,Small classifier,0.78,0.86
+MiniCheck,general,Small classifier,0.66,0.3
+MiniCheck,medical,Small classifier,0.44,0.3
+MiniCheck,finance,Small classifier,0.9,0.96
