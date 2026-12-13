@@ -6,7 +6,7 @@
 
 This project tests how well eight RAG hallucination detectors hold up on medical and financial documents compared with general text, and which kinds of errors explain their failures. All detectors run on the same 300-example test set built from [RAGBench](https://huggingface.co/datasets/galileo-ai/ragbench) (Friel et al., 2024), and all run free on a single Colab GPU.
 
-**Code:** [Google Colab notebook](https://colab.research.google.com/drive/1NpxnIizFyPvEi17ffhA897OmtwDMR0i8?usp=sharing) — `CS6180_FinalProject_Team4_AndrewJenson_Final.ipynb`
+**Code:** [Google Colab notebook](https://colab.research.google.com/drive/1NpxnIizFyPvEi17ffhA897OmtwDMR0i8?usp=sharing) — `CS6180_FinalProject_Team4_AndrewJenson.ipynb`
 
 ---
 
@@ -25,7 +25,7 @@ This project tests how well eight RAG hallucination detectors hold up on medical
 
 ```
 .
-├── CS6180_FinalProject_Team4_AndrewJenson_Final.ipynb   # the full project: data → detectors → evaluation → analysis
+├── CS6180_FinalProject_Team4_AndrewJenson.ipynb   # the full project: data → detectors → evaluation → analysis
 ├── README.md
 └── requirements.txt
 ```
